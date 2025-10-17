@@ -7,8 +7,8 @@ int op;
 string newText;
 do
 {
-    Console.WriteLine("----------------------------------");
-    Console.WriteLine("\nChoose an option:\n1 - Type a New Text\n2 - Undo Previous Action\n3 - Show History\n0 - Exit");
+    Console.WriteLine("\n----------------------------------");
+    Console.WriteLine("Choose an option:\n1 - Type a New Text\n2 - Undo Previous Action\n3 - Show History\n0 - Exit");
     Console.WriteLine("----------------------------------");
     op = int.Parse(Console.ReadLine()!);
     Console.WriteLine();
